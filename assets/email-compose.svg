@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="360" viewBox="0 0 720 360" role="img" aria-label="Send me an email">
+  <defs>
+    <linearGradient id="btn" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2F81F7"/>
+      <stop offset="1" stop-color="#6E40C9"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#000" flood-opacity="0.25"/>
+    </filter>
+    <style>
+      text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      .label { fill: #8B949E; font-size: 14px; }
+      .value { fill: #E6EDF3; font-size: 14px; }
+      .body  { fill: #C9D1D9; font-size: 15px; }
+      .caret { animation: blink 1s steps(1) infinite; }
+      @keyframes blink { 50% { opacity: 0; } }
+    </style>
+  </defs>
+
+  <!-- window -->
+  <g filter="url(#shadow)">
+    <rect x="20" y="16" width="680" height="320" rx="14" fill="#0D1117" stroke="#30363D"/>
+  </g>
+
+  <!-- title bar -->
+  <path d="M20 30a14 14 0 0 1 14-14h652a14 14 0 0 1 14 14v26H20z" fill="#161B22"/>
+  <line x1="20" y1="56" x2="700" y2="56" stroke="#30363D"/>
+  <circle cx="44" cy="36" r="6" fill="#FF5F57"/>
+  <circle cx="64" cy="36" r="6" fill="#FEBC2E"/>
+  <circle cx="84" cy="36" r="6" fill="#28C840"/>
+  <text x="360" y="41" text-anchor="middle" class="value" font-weight="600">New Message</text>
+
+  <!-- fields -->
+  <text x="44" y="88" class="label">To</text>
+  <rect x="92" y="72" width="236" height="24" rx="12" fill="#1F6FEB" fill-opacity="0.18" stroke="#1F6FEB" stroke-opacity="0.5"/>
+  <text x="104" y="89" class="value">calcutta53.mufaddal@gmail.com</text>
+  <line x1="44" y1="108" x2="676" y2="108" stroke="#21262D"/>
+
+  <text x="44" y="134" class="label">Subject</text>
+  <text x="112" y="134" class="value" font-weight="600">Let's work together</text>
+  <line x1="44" y1="152" x2="676" y2="152" stroke="#21262D"/>
+
+  <!-- body -->
+  <text x="44" y="186" class="body">Hi Mufaddal,</text>
+  <text x="44" y="214" class="body">I'd like to talk about a project / role with you.</text>
+  <rect x="350" y="200" width="2" height="18" fill="#58A6FF" class="caret"/>
+
+  <!-- footer -->
+  <line x1="20" y1="276" x2="700" y2="276" stroke="#21262D"/>
+  <rect x="44" y="290" width="112" height="34" rx="17" fill="url(#btn)"/>
+  <text x="82" y="312" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="600">Send</text>
+  <path d="M126 300l16 7-16 7 3-7z" fill="#FFFFFF"/>
+  <text x="676" y="312" text-anchor="end" class="label">Click to open in your email app  ↗</text>
+</svg>

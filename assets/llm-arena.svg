@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="547" viewBox="0 0 960 547" role="img" aria-label="LLM Arena: three models racing head-to-head">
+  <defs>
+    <radialGradient id="glow" cx="0.85" cy="0" r="0.9">
+      <stop offset="0" stop-color="#6E40C9" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#0D1117" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="a" x1="0" x2="1"><stop offset="0" stop-color="#2F81F7"/><stop offset="1" stop-color="#58A6FF"/></linearGradient>
+    <linearGradient id="b" x1="0" x2="1"><stop offset="0" stop-color="#6E40C9"/><stop offset="1" stop-color="#A371F7"/></linearGradient>
+    <linearGradient id="c" x1="0" x2="1"><stop offset="0" stop-color="#1F883D"/><stop offset="1" stop-color="#3FB950"/></linearGradient>
+    <style>
+      text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      .bar { transform-box: fill-box; transform-origin: left; animation: race 3.2s ease-out infinite; }
+      .b2 { animation-duration: 3.8s; } .b3 { animation-duration: 4.4s; }
+      @keyframes race { 0% { transform: scaleX(0.05); } 70%,100% { transform: scaleX(1); } }
+    </style>
+  </defs>
+
+  <rect width="960" height="547" fill="#0D1117"/>
+  <rect width="960" height="547" fill="url(#glow)"/>
+
+  <text x="64" y="104" fill="#8B949E" font-size="18" letter-spacing="4">REAL-TIME MULTI-MODEL RACING</text>
+  <text x="64" y="168" fill="#E6EDF3" font-size="60" font-weight="700">LLM Arena</text>
+  <text x="64" y="208" fill="#C9D1D9" font-size="20">One prompt · 3 models stream in parallel · the community votes</text>
+
+  <!-- lanes -->
+  <g font-size="16">
+    <text x="64" y="282" fill="#E6EDF3" font-weight="600">Model A</text>
+    <rect x="180" y="266" width="560" height="20" rx="10" fill="#21262D"/>
+    <rect x="180" y="266" width="520" height="20" rx="10" fill="url(#a)" class="bar"/>
+    <text x="760" y="282" fill="#8B949E">tok/s · TTFT · $</text>
+
+    <text x="64" y="332" fill="#E6EDF3" font-weight="600">Model B</text>
+    <rect x="180" y="316" width="560" height="20" rx="10" fill="#21262D"/>
+    <rect x="180" y="316" width="430" height="20" rx="10" fill="url(#b)" class="bar b2"/>
+    <text x="760" y="332" fill="#8B949E">tok/s · TTFT · $</text>
+
+    <text x="64" y="382" fill="#E6EDF3" font-weight="600">Model C</text>
+    <rect x="180" y="366" width="560" height="20" rx="10" fill="#21262D"/>
+    <rect x="180" y="366" width="340" height="20" rx="10" fill="url(#c)" class="bar b3"/>
+    <text x="760" y="382" fill="#8B949E">tok/s · TTFT · $</text>
+  </g>
+
+  <!-- chips -->
+  <g font-size="15" font-weight="600">
+    <rect x="64" y="440" width="150" height="40" rx="20" fill="#161B22" stroke="#30363D"/>
+    <text x="139" y="466" text-anchor="middle" fill="#C9D1D9">Live streaming</text>
+    <rect x="228" y="440" width="150" height="40" rx="20" fill="#161B22" stroke="#30363D"/>
+    <text x="303" y="466" text-anchor="middle" fill="#C9D1D9">Crowd voting</text>
+    <rect x="392" y="440" width="150" height="40" rx="20" fill="#161B22" stroke="#30363D"/>
+    <text x="467" y="466" text-anchor="middle" fill="#C9D1D9">Leaderboard</text>
+    <rect x="556" y="440" width="190" height="40" rx="20" fill="#161B22" stroke="#30363D"/>
+    <text x="651" y="466" text-anchor="middle" fill="#C9D1D9">Prompt-injection guard</text>
+  </g>
+</svg>
